@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/alpine:3.23@sha256:a95a9a4236d9d8ea9250ac367ab8d83b161493788c5e05394c74ac5c95320875
+FROM ghcr.io/dockhippie/alpine:3.23@sha256:fb7d7c6dd974d3751c83728f01d99d51763825dbd5e1b941d2d6adc8b48eb6c5
 ENTRYPOINT [""]
 
 # renovate: datasource=github-releases depName=thegeeklab/wait-for
