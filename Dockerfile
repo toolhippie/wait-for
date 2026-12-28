@@ -2,7 +2,7 @@ FROM ghcr.io/dockhippie/alpine:3.25@sha256:323d52fce6f107bf083e41451aa7d50b72308
 ENTRYPOINT [""]
 
 # renovate: datasource=github-releases depName=thegeeklab/wait-for
-ENV WAIT_FOR_VERSION=0.4.4
+ENV WAIT_FOR_VERSION=0.4.5
 
 RUN apk update && \
   apk upgrade && \
